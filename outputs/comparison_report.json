@@ -1,0 +1,34 @@
+{
+  "accuracy": {
+    "lstm": 0.5077288941736029,
+    "transformer": 0.460166468489893
+  },
+  "f1": {
+    "lstm": 0.0,
+    "transformer": 0.6113013698171459
+  },
+  "auc_roc": {
+    "lstm": 0.5274638246840669,
+    "transformer": 0.44628290850671465
+  },
+  "directional_acc": {
+    "lstm": 0.48513674197384066,
+    "transformer": 0.5160523186682521
+  },
+  "mae": {
+    "lstm": 1.0485014558016983,
+    "transformer": 0.01832019191863072
+  },
+  "r2": {
+    "lstm": -3403.4391938339686,
+    "transformer": -0.09338156673123432
+  },
+  "strategy_sharpe": {
+    "lstm": 0.0,
+    "transformer": -1.198551347023276
+  },
+  "strategy_max_dd": {
+    "lstm": 0.0,
+    "transformer": -0.8508625679545145
+  }
+}

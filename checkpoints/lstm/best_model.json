@@ -1,0 +1,40 @@
+{
+  "config": {
+    "input_size": 23,
+    "hidden_sizes": [
+      128,
+      64
+    ],
+    "dense_sizes": [
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "use_layer_norm": true,
+    "use_war_gating": true,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "seed": 42
+  },
+  "history": {
+    "train_loss": [
+      0.8349335280219836
+    ],
+    "val_loss": [
+      0.9790173778928306
+    ],
+    "train_acc": [
+      0.5136474867724868
+    ],
+    "val_acc": [
+      0.5249255952380952
+    ],
+    "train_mae": [
+      0.7019314236367049
+    ],
+    "val_mae": [
+      0.8369707435449445
+    ]
+  },
+  "best_val_loss": 0.9790173778928306
+}

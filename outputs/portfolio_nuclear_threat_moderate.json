@@ -1,0 +1,145 @@
+{
+  "scenario": "Nuclear Threat / Existential War",
+  "scenario_details": "Nuclear standoff, existential military threat (e.g. Trump-Russia)",
+  "stress_index": 0.975,
+  "stress_label": "EXTREME \u2014 Existential / nuclear level threat",
+  "investment": 1000000.0,
+  "currency": "INR",
+  "risk_profile": "moderate",
+  "horizon_years": 1.0,
+  "allocation": {
+    "Gold": {
+      "weight_pct": 23.39,
+      "amount": 233944.18,
+      "expected_return": 44.08,
+      "expected_vol": 51.54,
+      "sharpe_score": 0.777,
+      "war_effect": 21.82,
+      "description": "Gold \u2014 classic safe haven in all crises"
+    },
+    "Government_Bonds": {
+      "weight_pct": 21.11,
+      "amount": 211071.67,
+      "expected_return": 22.77,
+      "expected_vol": 20.62,
+      "sharpe_score": 0.91,
+      "war_effect": 11.64,
+      "description": "10-year govt bonds \u2014 flight to safety"
+    },
+    "Defense_Stocks": {
+      "weight_pct": 17.09,
+      "amount": 170924.5,
+      "expected_return": 35.19,
+      "expected_vol": 54.98,
+      "sharpe_score": 0.567,
+      "war_effect": 26.19,
+      "description": "Lockheed, BAE, HAL, L&T Defence etc."
+    },
+    "USD_ForexSafe": {
+      "weight_pct": 13.34,
+      "amount": 133386.32,
+      "expected_return": 23.22,
+      "expected_vol": 27.49,
+      "sharpe_score": 0.699,
+      "war_effect": 13.09,
+      "description": "USD / CHF / JPY safe haven currencies"
+    },
+    "Food_Commodities": {
+      "weight_pct": 8.87,
+      "amount": 88729.7,
+      "expected_return": 22.38,
+      "expected_vol": 61.85,
+      "sharpe_score": 0.297,
+      "war_effect": 16.0,
+      "description": "Wheat, corn, agricultural commodities"
+    },
+    "Real_Estate_REIT": {
+      "weight_pct": 5.01,
+      "amount": 50082.53,
+      "expected_return": -30.83,
+      "expected_vol": 68.73,
+      "sharpe_score": -0.507,
+      "war_effect": -17.46,
+      "description": "Real estate investment trusts"
+    },
+    "Cash_MoneyMarket": {
+      "weight_pct": 3.13,
+      "amount": 31341.6,
+      "expected_return": 5.53,
+      "expected_vol": 3.44,
+      "sharpe_score": 0.447,
+      "war_effect": 2.91,
+      "description": "Liquid cash / FD / money market funds"
+    },
+    "Oil_Energy": {
+      "weight_pct": 2.79,
+      "amount": 27931.43,
+      "expected_return": 13.96,
+      "expected_vol": 103.09,
+      "sharpe_score": 0.097,
+      "war_effect": 17.46,
+      "description": "Oil ETFs / Energy sector"
+    },
+    "Large_Cap_Equity": {
+      "weight_pct": 2.1,
+      "amount": 21040.69,
+      "expected_return": -40.86,
+      "expected_vol": 61.85,
+      "sharpe_score": -0.725,
+      "war_effect": -24.73,
+      "description": "S&P 500 / Nifty 50 large caps"
+    },
+    "Defensive_Equity": {
+      "weight_pct": 1.92,
+      "amount": 19196.35,
+      "expected_return": -14.79,
+      "expected_vol": 41.23,
+      "sharpe_score": -0.456,
+      "war_effect": -8.73,
+      "description": "Utilities, Healthcare, Consumer staples"
+    },
+    "Silver": {
+      "weight_pct": 0.95,
+      "amount": 9490.02,
+      "expected_return": 28.86,
+      "expected_vol": 75.6,
+      "sharpe_score": 0.329,
+      "war_effect": 14.55,
+      "description": "Silver \u2014 safe haven + industrial use"
+    },
+    "Mid_Cap_Equity": {
+      "weight_pct": 0.29,
+      "amount": 2861.01,
+      "expected_return": -41.96,
+      "expected_vol": 85.91,
+      "sharpe_score": -0.535,
+      "war_effect": -27.64,
+      "description": "Mid cap stocks \u2014 higher return, higher risk"
+    }
+  },
+  "portfolio_metrics": {
+    "annual_return_pct": 24.24,
+    "annual_vol_pct": 18.13,
+    "sharpe_ratio": 1.117,
+    "max_drawdown_est_pct": -36.26
+  },
+  "monte_carlo": {
+    "pessimistic_10pct": 1000309.31,
+    "below_average_25pct": 1111812.82,
+    "median_50pct": 1255135.44,
+    "good_75pct": 1418254.69,
+    "best_90pct": 1581090.13,
+    "prob_profit_pct": 90.0,
+    "prob_loss_10pct": 3.1,
+    "prob_loss_30pct": 0.1,
+    "median_max_drawdown": -11.98
+  },
+  "war_regime_insights": [
+    "\u26a0\ufe0f  EXTREME WAR REGIME: war_intensity=0.97. Model strongly recommends capital preservation over returns. Gold and Government Bonds are your anchors.",
+    "\ud83e\udd47 Gold allocation \u20b9233,944 (23.39%): Historically gold surges in every crisis \u2014 WW2 +80%, 2008 GFC +25%, COVID +25%, Iran-Israel 2024 +25%. Your strongest crisis hedge.",
+    "\ud83d\udee1\ufe0f  Defense stocks \u20b9170,924 (17.09%): War regimes consistently boost defense sector. HAL, L&T Defence (India) / Lockheed, RTX (Global).",
+    "\ud83d\udcf0 Extreme negative sentiment (-0.95): Market fear is at peak \u2014 historically this is when contrarian long positions in equities start paying off 12-18 months later.",
+    "\ud83d\udee2\ufe0f  Oil/Energy exposure: Russia-Ukraine caused nat gas +500%, 1973 oil crisis caused oil \u00d74. Energy is a war-regime alpha source.",
+    "\ud83d\udcca Model confidence: Stress index = 0.97/1.00. This allocation was tested against 14 historical crises (WW1, WW2, 1973 Oil, GFC 2008, COVID, Russia-Ukraine, Iran-Israel etc.)"
+  ]
+}

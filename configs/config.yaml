@@ -1,0 +1,87 @@
+# War & Crisis Market Predictor — Configuration
+# ================================================
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  seq_len: 60
+  feature_set: "all"       # all | price_only | price_technical | price_war
+  scale_method: "standard" # standard | minmax
+  val_ratio: 0.10
+  test_ratio: 0.10
+
+lstm:
+  hidden_sizes: [128, 64]
+  dense_sizes: [64, 32]
+  dropout: 0.3
+  use_layer_norm: true
+  use_war_gating: true
+  lr: 0.001
+  weight_decay: 0.0001
+  seed: 42
+
+transformer:
+  d_model: 128
+  n_heads: 8
+  n_layers: 4
+  d_ff: 512
+  dropout: 0.1
+  use_adaptive_fusion: true
+  use_regime_signal: true
+  lr: 0.0005
+  weight_decay: 0.0001
+  seed: 42
+
+training:
+  epochs: 50
+  batch_size: 32
+  patience: 10
+  checkpoint_dir: "checkpoints"
+  output_dir: "outputs"
+
+# Crisis events and their documented market impact (for reference)
+events:
+  WW1_1914_1918:
+    source: "NBER, Dow Jones Historical"
+    equity_peak_loss: "-50% (adjusted)"
+    notes: "NYSE closed Jul-Dec 1914, then reopened at lower levels"
+
+  GreatDepression_1929_1939:
+    source: "NBER, S&P 500 historical"
+    equity_peak_loss: "-89% (Dow peak 1929 to trough 1932)"
+    notes: "Bank failures, deflationary spiral, Smoot-Hawley tariffs"
+
+  WW2_1939_1945:
+    source: "Bloomberg historical, CRSP"
+    equity_peak_loss: "-40% initial, then recovery"
+    notes: "US industrial output tripled, market ultimately rose"
+
+  OilCrisis_1973:
+    source: "IMF, S&P 500"
+    equity_peak_loss: "-46% (1973-1974)"
+    notes: "OPEC embargo, stagflation, Nixon shock"
+
+  HarshadMehta_1992_India:
+    source: "BSE archives, RBI reports"
+    equity_peak_loss: "-55% from peak (BSE Sensex)"
+    notes: "Securities scam, bank receipts fraud, Rs 5000 Cr"
+
+  GFC_2008:
+    source: "S&P 500, IMF WEO"
+    equity_peak_loss: "-57% (Oct 2007 to Mar 2009)"
+    notes: "Lehman collapse, CDO crisis, global recession"
+
+  COVID19_2020:
+    source: "S&P 500 historical"
+    equity_peak_loss: "-34% in 23 trading days"
+    notes: "Fastest 30% crash in history; V-shaped recovery"
+
+  RussiaUkraine_2022:
+    source: "Bloomberg, ECB"
+    equity_peak_loss: "-25% S&P in 2022; European energy crisis"
+    notes: "Natural gas cut, wheat shortage, record inflation"
+
+  IranIsrael_2024:
+    source: "Reuters, World Bank"
+    equity_peak_loss: "Limited; gold hit ATH $2700+"
+    notes: "Direct ballistic missile exchange Apr 2024"
